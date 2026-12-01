@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>The Living Forward Course · Holiday Sale</title>
+<title>The Living Forward Course · Holiday Price</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,600;0,7..72,700;1,7..72,600&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
@@ -72,8 +72,8 @@ h2.section span{display:block;font-family:var(--sans);font-weight:600;font-size:
 .bar.upcoming .num{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--slate)}
 .bar .tip{position:absolute;top:-6px;left:50%;transform:translate(-50%,-100%);background:var(--navy);color:var(--paper);font-size:14px;padding:6px 10px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .12s}
 .bar:hover .tip,.bar:focus .tip{opacity:1}
-.bar:nth-child(-n+2) .tip{left:0;transform:translateY(-100%)}
-.bar:nth-last-child(-n+2) .tip{left:auto;right:0;transform:translateY(-100%)}
+.bar.tl .tip{left:0;transform:translateY(-100%)}
+.bar.tr .tip{left:auto;right:0;transform:translateY(-100%)}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:10px;text-align:center}
 .days div{font-weight:700;font-size:15px;color:var(--navy)}
 .days span{display:block;font-weight:400;font-size:13px;color:var(--slate)}
@@ -118,6 +118,11 @@ footer b{color:var(--navy)}
   .card{padding:22px 18px}
   .logo img{height:44px}
   .bars{gap:6px;height:200px}
+  .bar .tip{white-space:normal;width:max-content;max-width:140px;text-align:center}
+  .bars{gap:4px} .days{gap:4px}
+  .bar.upcoming .num{font-size:11px}
+  .days div{font-size:13px}
+  .days span{font-size:10px;white-space:nowrap}
   .days{gap:6px}
   .days span{font-size:11px}
   .bar .num{font-size:20px}
@@ -145,30 +150,30 @@ footer b{color:var(--navy)}
 <div class="wrap">
   <header>
     <div class="logo"><img src="../sol-course-page/assets/logo.png" alt="Spark of Life"></div>
-    <div class="eyebrow" id="eyebrow">Black Friday to Cyber Monday</div>
-    <h1>The Living Forward Course<span>Holiday Sale at a Glance</span></h1>
+    <div class="eyebrow" id="eyebrow">The $99 Holiday Price</div>
+    <h1>The Living Forward Course<span>Holiday Price at a Glance</span></h1>
   </header>
 
   <section class="hero">
     <div class="m">
-      <div class="label">Courses Sold This Sale</div>
+      <div class="label">Courses Sold at $99</div>
       <div class="big with-total"><span id="salecount">-</span><span class="total"><b id="alltotal">-</b>total sold</span></div>
-      <div class="sub">Since the sale began Thursday</div>
+      <div class="sub">Since Thursday, November 26</div>
     </div>
     <div class="m">
-      <div class="label">Sale Revenue</div>
+      <div class="label">Course Sales</div>
       <div class="big" id="revenue">-</div>
-      <div class="sub" id="revsub">At the $99 sale price</div>
+      <div class="sub" id="revsub">At the $99 holiday price</div>
     </div>
     <div class="m">
       <div class="label">Course Page Visits</div>
       <div class="big" id="advisits">-</div>
-      <div class="sub">From the Black Friday ads</div>
+      <div class="sub">From the holiday ads</div>
     </div>
   </section>
 
   <div class="strip">
-    <div>Code <span class="code" id="code">-</span> &middot; <s id="regprice">-</s> <b id="saleprice">-</b> &middot; Ends <b id="ends">-</b></div>
+    <div><span id="codewrap">Code <span class="code" id="code">-</span></span> &middot; <s id="regprice">-</s> <b id="saleprice">-</b> &middot; Ends <b id="ends">-</b></div>
     <div class="left" id="countdown"></div>
   </div>
 
@@ -176,7 +181,7 @@ footer b{color:var(--navy)}
   <section class="card">
     <div class="bars" id="bars"></div>
     <div class="days" id="days"></div>
-    <p class="note">The sale began Thursday, November 26 at 5 p.m. Eastern.</p>
+    <p class="note">The $99 holiday price began Thursday, November 26 at 5 p.m. Eastern.</p>
   </section>
 
   <h2 class="section">Facebook &amp; Instagram Ads <span><button class="pv-link" type="button" data-pv="" id="adpv">Preview the ad</button></span></h2>
@@ -195,14 +200,14 @@ footer b{color:var(--navy)}
     <div class="card wide">
       <div class="k">How the Ads Work</div>
       <ul class="learn" style="margin-top:12px">
-        <li>Two ads are running: &ldquo;$100 Off This Weekend&rdquo; and &ldquo;A Gift of Hope.&rdquo;</li>
+        <li>Weekend ads ran Friday through Sunday and a one-day ad ran Monday. A new ad for the $99 holiday price runs Tuesday through Friday.</li>
         <li>They reach people who already know Spark of Life, and people who are new to it.</li>
         <li id="warmup">-</li>
       </ul>
     </div>
   </section>
 
-  <h2 class="section">Sale Emails <span id="emailsub">-</span></h2>
+  <h2 class="section">Holiday Emails <span id="emailsub">-</span></h2>
   <section class="card">
     <table class="em">
       <thead><tr><th>Email</th><th class="n hide-sm">Reached</th><th class="n">Opened</th><th class="n">Clicked</th></tr></thead>
@@ -228,18 +233,18 @@ footer b{color:var(--navy)}
   $('salecount').textContent = n(sold);
   $('alltotal').textContent = n((D.enrolledBeforeSale||0) + sold);
   $('revenue').textContent = money(rev);
-  $('revsub').textContent = 'At the $' + (D.salePrice||99) + ' sale price';
+  $('revsub').textContent = 'At the $' + (D.salePrice||99) + ' holiday price';
   $('advisits').textContent = n(D.adVisits);
   if (D.eyebrow) $('eyebrow').textContent = D.eyebrow;
 
   // Sale strip and countdown
-  $('code').textContent = D.code || '';
+  if (D.code) { $('code').textContent = D.code; } else { $('codewrap').textContent = 'No code needed'; }
   $('regprice').textContent = '$' + (D.regularPrice||199);
   $('saleprice').textContent = '$' + (D.salePrice||99);
   $('ends').textContent = D.saleEndsText || '';
   function tick(){
     var ms = new Date(D.saleEnds) - new Date();
-    if (!(ms > 0)) { $('countdown').textContent = 'The sale has ended'; return; }
+    if (!(ms > 0)) { $('countdown').textContent = 'The holiday price has ended'; return; }
     var d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5), m = Math.floor(ms%36e5/6e4);
     var parts = [];
     if (d) parts.push(d + (d===1?' day':' days'));
@@ -250,14 +255,14 @@ footer b{color:var(--navy)}
   tick(); setInterval(tick, 30000);
 
   // Courses sold by day
-  var cols = 'repeat(' + (days.length||1) + ',1fr)';
+  var cols = 'repeat(' + (days.length||1) + ',minmax(0,1fr))';
   $('bars').style.gridTemplateColumns = cols; $('days').style.gridTemplateColumns = cols;
   var max = Math.max.apply(null, days.map(function(d){ return d.count||0; }).concat([1]));
-  $('bars').innerHTML = days.map(function(d){
-    var up = d.upcoming;
+  $('bars').innerHTML = days.map(function(d, i){
+    var up = d.upcoming, side = i < days.length/3 ? ' tl' : (i >= days.length*2/3 ? ' tr' : '');
     var h = up ? 0 : Math.max((d.count||0)/max*100, 1.5);
     var tip = up ? 'Still ahead' : (d.count + (d.count===1?' course sold':' courses sold') + (d.today?' so far today':'') + (d.note?' ('+d.note+')':''));
-    return '<div class="bar'+(up?' upcoming':'')+'" tabindex="0"><span class="tip">'+d.day+', '+d.date+': '+tip+'</span>'
+    return '<div class="bar'+(up?' upcoming':'')+side+'" tabindex="0"><span class="tip">'+d.day+', '+d.date+': '+tip+'</span>'
          + '<div class="num">'+(up?'Ahead':n(d.count))+'</div><div class="fill" style="height:'+h+'%"></div></div>';
   }).join('');
   $('days').innerHTML = days.map(function(d){
@@ -284,7 +289,7 @@ footer b{color:var(--navy)}
   $('adbudget').textContent = D.adRunsThrough || '';
   $('adcpv').textContent = money(D.adCostPerVisit, 2);
   $('adreach').textContent = n(D.adReach);
-  if (D.warmupVisits) $('warmup').textContent = 'A warm-up video with David ran Tuesday through Thursday before the sale and brought ' + n(D.warmupVisits) + ' more visits to the course page.';
+  if (D.warmupVisits) $('warmup').textContent = 'A warm-up video with David ran the three days before the holiday price began and brought ' + n(D.warmupVisits) + ' more visits to the course page.';
   else $('warmup').remove();
 
   $('updated').textContent = D.updated || '';
