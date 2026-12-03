@@ -1,7 +1,7 @@
 // Spark of Life · The Living Forward Course holiday price dashboard
 // Update these numbers, then push. Everything on the page reads from here.
 window.SALE = {
-  updated: "Tuesday, December 1 at 4:55 p.m. Eastern",
+  updated: "Thursday, December 3 at 9:00 a.m. Eastern",
   eyebrow: "The $99 Holiday Price",
 
   // Sale details (no code needed: the $99 price is applied at checkout)
@@ -24,30 +24,31 @@ window.SALE = {
     { day: "Sat", date: "Nov 28", count: 1, amount: 99 },
     { day: "Sun", date: "Nov 29", count: 0, amount: 0 },
     { day: "Mon", date: "Nov 30", count: 3, amount: 297 },
-    { day: "Tue", date: "Dec 1", count: 0, amount: 0, today: true },
-    { day: "Wed", date: "Dec 2", upcoming: true },
-    { day: "Thu", date: "Dec 3", upcoming: true },
+    { day: "Tue", date: "Dec 1", count: 0, amount: 0 },
+    { day: "Wed", date: "Dec 2", count: 1, amount: 99 },
+    { day: "Thu", date: "Dec 3", count: 0, amount: 0, today: true },
     { day: "Fri", date: "Dec 4", upcoming: true }
   ],
 
   // Holiday emails (GHL Marketing > Emails > each campaign's Statistics)
   emails: [
-    { name: "Hope for the holidays: grief course $99", date: "Thu, Nov 26", delivered: 5751, openRate: 15.84, clickRate: 0.24 },
-    { name: "It’s Black Friday: The Living Forward Course is Only $99", date: "Fri, Nov 27", delivered: 4486, openRate: 14.51, clickRate: 0.22 },
-    { name: "Hope, one lesson at a time", date: "Fri, Nov 27", delivered: 5738, openRate: 16.12, clickRate: 0.26 },
-    { name: "12 video lessons for grief, $99 this weekend", date: "Sat, Nov 28", delivered: 5732, openRate: 16.54, clickRate: 0.26 },
-    { name: "Still time: 12 video lessons for grief, $99", date: "Sun, Nov 29", delivered: 5598, openRate: 16.74, clickRate: 0.30 },
-    { name: "Last day: 12 video lessons for grief, $99", date: "Mon, Nov 30", delivered: 2587, openRate: 11.48, clickRate: 0.12 }
+    { name: "Hope for the holidays: grief course $99", date: "Thu, Nov 26", delivered: 5751, openRate: 15.89, clickRate: 0.24 },
+    { name: "It’s Black Friday: The Living Forward Course is Only $99", date: "Fri, Nov 27", delivered: 4486, openRate: 14.62, clickRate: 0.22 },
+    { name: "Hope, one lesson at a time", date: "Fri, Nov 27", delivered: 5738, openRate: 16.24, clickRate: 0.26 },
+    { name: "12 video lessons for grief, $99 this weekend", date: "Sat, Nov 28", delivered: 5732, openRate: 16.82, clickRate: 0.26 },
+    { name: "Still time: 12 video lessons for grief, $99", date: "Sun, Nov 29", delivered: 5598, openRate: 17.01, clickRate: 0.30 },
+    { name: "Last day: 12 video lessons for grief, $99", date: "Mon, Nov 30", delivered: 2587, openRate: 11.94, clickRate: 0.12 },
+    { name: "When the holidays hurt: a gift from David", date: "Wed, Dec 2", delivered: 5497, openRate: 15.44, clickRate: 0.27 }
   ],
-  emailsStillToCome: "Wednesday morning’s email, and a last-day email on Friday",
+  emailsStillToCome: "a last-day email on Friday at 9 a.m.",
 
   // Meta ads (Ads Manager > "SOL - Living Forward Black Friday + Cyber Monday $99 - Nov 2026",
   // all sale ad sets Nov 26 to Dec 4; the Nov 24-26 warm-up ad set is shown separately)
-  adSpend: 297.04,
+  adSpend: 347.94,
   adBudget: 430,
-  adVisits: 1691,         // Landing page views
-  adReach: 7219,
-  adCostPerVisit: 0.18,
+  adVisits: 2164,         // Landing page views
+  adReach: 8203,
+  adCostPerVisit: 0.16,
   adRunsThrough: "Runs through Friday, December 4",
   adPreview: "previews/ad-holiday-thru-friday.jpg",
   warmupVisits: 242       // Warm-up video ad, Tuesday to Thursday before the holiday price
