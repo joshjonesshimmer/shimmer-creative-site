@@ -1,7 +1,7 @@
 // Spark of Life · The Living Forward Course holiday price dashboard
 // Update these numbers, then push. Everything on the page reads from here.
 window.SALE = {
-  updated: "Thursday, December 3 at 9:00 a.m. Eastern",
+  updated: "Sunday, December 6 at 7:00 a.m. Eastern (final results)",
   eyebrow: "The $99 Holiday Price",
 
   // Sale details (no code needed: the $99 price is applied at checkout)
@@ -26,8 +26,8 @@ window.SALE = {
     { day: "Mon", date: "Nov 30", count: 3, amount: 297 },
     { day: "Tue", date: "Dec 1", count: 0, amount: 0 },
     { day: "Wed", date: "Dec 2", count: 1, amount: 99 },
-    { day: "Thu", date: "Dec 3", count: 0, amount: 0, today: true },
-    { day: "Fri", date: "Dec 4", upcoming: true }
+    { day: "Thu", date: "Dec 3", count: 0, amount: 0 },
+    { day: "Fri", date: "Dec 4", count: 1, amount: 99, note: "Holiday price ended at 11:59 p.m." }
   ],
 
   // Holiday emails (GHL Marketing > Emails > each campaign's Statistics)
@@ -38,18 +38,19 @@ window.SALE = {
     { name: "12 video lessons for grief, $99 this weekend", date: "Sat, Nov 28", delivered: 5732, openRate: 16.82, clickRate: 0.26 },
     { name: "Still time: 12 video lessons for grief, $99", date: "Sun, Nov 29", delivered: 5598, openRate: 17.01, clickRate: 0.30 },
     { name: "Last day: 12 video lessons for grief, $99", date: "Mon, Nov 30", delivered: 2587, openRate: 11.94, clickRate: 0.12 },
-    { name: "When the holidays hurt: a gift from David", date: "Wed, Dec 2", delivered: 5497, openRate: 15.44, clickRate: 0.27 }
+    { name: "When the holidays hurt: a gift from David", date: "Wed, Dec 2", delivered: 5497, openRate: 15.44, clickRate: 0.27 },
+    { name: "Last day for $99: The Living Forward Course", date: "Fri, Dec 4", delivered: 5484, openRate: 15.63, clickRate: 0.26 }
   ],
-  emailsStillToCome: "a last-day email on Friday at 9 a.m.",
+  emailsStillToCome: "",
 
   // Meta ads (Ads Manager > "SOL - Living Forward Black Friday + Cyber Monday $99 - Nov 2026",
   // all sale ad sets Nov 26 to Dec 4; the Nov 24-26 warm-up ad set is shown separately)
-  adSpend: 347.94,
+  adSpend: 392.43,
   adBudget: 430,
-  adVisits: 2164,         // Landing page views
-  adReach: 8203,
-  adCostPerVisit: 0.16,
-  adRunsThrough: "Runs through Friday, December 4",
+  adVisits: 2679,         // Landing page views
+  adReach: 9052,
+  adCostPerVisit: 0.15,
+  adRunsThrough: "Ran through Friday, December 4",
   adPreview: "previews/ad-holiday-thru-friday.jpg",
   warmupVisits: 242       // Warm-up video ad, Tuesday to Thursday before the holiday price
 };
